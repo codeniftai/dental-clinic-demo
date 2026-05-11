@@ -1,0 +1,64 @@
+.floating-actions {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 1000;
+}
+
+.float-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: var(--shadow-lg);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.whatsapp {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+}
+
+.call {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.mobile-sticky-bar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--glass-border);
+  z-index: 999;
+}
+
+.mobile-sticky-bar .w-full {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .floating-actions {
+    bottom: 5.5rem; /* Above the mobile bar */
+    right: 1rem;
+  }
+  
+  .float-btn {
+    width: 50px;
+    height: 50px;
+  }
+
+  .mobile-sticky-bar {
+    display: block;
+  }
+}

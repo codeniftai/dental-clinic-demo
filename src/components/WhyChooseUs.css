@@ -1,0 +1,123 @@
+.why-choose-us {
+  position: relative;
+  overflow: hidden;
+}
+
+.wcu-header {
+  margin-bottom: 4rem;
+}
+
+.text-white { color: white; }
+
+.wcu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 5rem;
+}
+
+.wcu-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 2.5rem 2rem;
+  border-radius: 24px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.wcu-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(0, 162, 211, 0.5);
+}
+
+.wcu-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, rgba(0, 162, 211, 0.2), rgba(10, 147, 150, 0.2));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  border: 1px solid rgba(0, 162, 211, 0.3);
+}
+
+.wcu-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.wcu-desc {
+  color: #CBD5E1;
+  font-size: 0.95rem;
+}
+
+/* Infographic */
+.wcu-infographic {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+  padding: 3rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  color: white;
+  font-weight: 600;
+}
+
+.info-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 162, 211, 0.1);
+  border: 2px dashed rgba(0, 162, 211, 0.5);
+  animation: spin-slow 15s linear infinite;
+}
+
+.info-num {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  animation: spin-reverse 15s linear infinite; /* Keep text upright */
+}
+
+@keyframes spin-slow {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes spin-reverse {
+  100% { transform: rotate(-360deg); }
+}
+
+@media (max-width: 768px) {
+  .wcu-infographic {
+    gap: 2rem;
+    padding: 2rem;
+  }
+  
+  .info-circle {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .info-num {
+    font-size: 2rem;
+  }
+}
